@@ -14,27 +14,47 @@
 </head>
 <body>
     <header>   
-        <nav class="flex flex-wrap items-center justify-between bg-background p-4 p-5 border-b-2 border-dark-blue-500">
-            <a href="index.html" class="flex flex-wrap items-center gap-2">
-                <div src="" alt="" class="rounded-sm bg-dark-blue-500 w-5 h-5"></div>
-                <h1 class="font-heading text-body xl:text-h2 font-bold" >Support Crew</h1>
+        <nav class="flex flex-wrap items-center justify-between py-3 px-4 md:px-16 border-b-2 border-dark-blue-500 bg-dark-blue-500 text-cream-500 ">
+            <a href="index.html" class="flex flex-wrap items-center gap-2" aria-current="page">
+                <div src="" alt="" class="rounded-sm bg-cream-500 w-5 h-5"></div>
+                <p class="font-display text-h3 md:text-h2 font-bold">Support Crew</p>
             </a>
-            <button class="flex items-center size-6">
+            <div class="hidden md:inline">
+                <ul class="flex gap-5">
+                    <li>Services</li>
+                    <li>Resources</li>
+                    <li>About Us</li>
+                    <li>Contact</li>
+                    <li class="ml-2">
+                        <a href="process.html" class="bg-blue-400 border-2 border-dark-blue-400 rounded-full font-sans font-bold text-body-md text-center text-text py-2 px-5 text-wrap">
+                            Request support
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <button class="flex items-center size-8 md:hidden">
                 <svg data-nav-toggle-icon-open="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M4 6h16M4 12h16M4 18h16"></path></svg>
             </button>
         </nav>
     </header>
-    <main  class="flex flex-col items-center justify-center p-4">
-        <div class="text-body p-6 xl:p-10 xl:text-title flex flex-col h-40 justify-center bg-dark-blue-500 mb-2 rounded-md">
-            <h1 class="text-cream-500">Your independence <span class="font-bold">starts now!</span></h1>
-            <p class="text-p text-cream-500">Care and support designed for independence and confidence with technology.</p>
+    <main  class="grid grid-cols-1 gap-4 px-4 py-10 md:grid-cols-2 md:gap-6 md:px-16 items-center justify-center bg-background">
+        <div class="md:flex md:flex-col md:gap-6">
+            <p class="uppercase font-bold font-sans text-dark-blue-400 text-xs">- Digital support, made digital</p>
+            <p class="font-display text-h1 leading-12">Your independence <span class="font-bold">starts now!</span></p>
+            <div class="flex flex-col gap-10">
+                <p class="font-sans text-body-md text-dark-blue-400">Care and support designed for independence and confidence with technology.</p>
+                <div class="flex flex-col gap-4 md:flex-row items-center">
+                    <a href="process.html" class="bg-blue-400 border-2 border-dark-blue-400 rounded-full font-sans font-bold text-body-md md:font-medium md:text-h4 text-center text-cream-500 py-3 px-4 md:py-2 px-5 text-wrap">
+                            Request support
+                    </a>
+                    <p class="font-sans text-center underline underline-offset-8">Explore our services</p>
+                </div>
+            </div>
         </div>
-        <a href="process.html" class="bg-blue-200 border-2 border-dark-blue-500 rounded-md text-text  w-50 p-4 text-wrap">
-            Request support ->
-        </a>
+        <img src="images/smiling_group.jpg" alt="A group of people smiling to the camera" class="rounded-4xl h-80 mt-5 md:h-150 object-cover">
     </main>
-    <footer class="mt-auto bg-dark-blue-500 text-cream-500 p-4 ">
+    <!-- <footer class="mt-auto bg-dark-blue-500 text-cream-500 p-4 ">
         <div class="flex flex-col justify-center items-center flex-wrap gap-4 text-cream-500">
             <a href="" class="flex flex-wrap items-center gap-2 text-body xl:text-h2">
                 <div src="" alt="" class="rounded-sm bg-background w-5 h-5"></div>
@@ -46,6 +66,6 @@
                 <li><a href="how-it-works.html">How it works</a></li>
             </ul>
         </div>
-    </footer>
+    </footer> -->
 </body>
 </html>
