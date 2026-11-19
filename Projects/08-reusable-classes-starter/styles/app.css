@@ -22,6 +22,10 @@
   /* text sizes: --text-* makes the text-display and text-h2 utilities */
   --text-display: clamp(2.5rem, 1.6rem + 4vw, 5rem);
   --text-h2: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem);
+
+  --border-rule-size-2: 2px;
+  --border-rule-size-3: 3px;
+
 }
 
 /* A plain variable, not a token: no utility is wanted, so it sits outside
@@ -85,4 +89,9 @@
     @apply inline-block font-bold text-link decoration-[0.1em] underline-offset-[0.2em] transition-[text-decoration-thickness] duration-120 group-focus-within:decoration-[0.18em] group-hover:decoration-[0.18em] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-link
   }
 
+}
+
+@utility border-rule-* {
+  border-width: calc(--value(--border-rule-size-*) * 1.5);
+  border-color: var(--color-ink);
 }

@@ -31,3 +31,9 @@
    --text-body-xs: 0.8rem;
 
 }
+
+@layer components {
+   .hoverBtn {
+      @apply font-sans font-bold cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-blue-100 rounded-full px-5 py-1 hover:text-text active:bg-blue-100 focus-visible:outline-3 focus-visible:outline-offset-3
+   }
+}
