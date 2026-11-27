@@ -8,15 +8,24 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
+    <script>
+        try {
+            var saved = localStorage.getItem("theme");
+            document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+        } catch (e) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
+
     <link rel="stylesheet" href="assets/app.css" />
 
     <title>Home</title>
 </head>
 <body>
     <header>   
-        <nav class="flex flex-wrap items-center justify-between py-3 px-4 md:px-16 border-b-2 border-dark-blue-500 bg-dark-blue-500 text-cream-500 ">
+        <nav class="flex flex-wrap items-center justify-between py-3 px-4 md:px-16 border-b-2 border-dark-blue-500 bg-background text-text ">
             <a href="index.html" class="flex flex-wrap items-center gap-2" aria-current="page">
-                <div src="" alt="" class="rounded-sm bg-cream-500 w-5 h-5"></div>
+                <div src="" alt="" class="rounded-sm bg-accent w-5 h-5"></div>
                 <p class="font-display text-h3 md:text-h2 font-bold">Support Crew</p>
             </a>
             <div class="hidden md:inline">
@@ -33,6 +42,7 @@
                     </li>
                 </ul>
             </div>
+            <buttton type="button" data-theme-toggle aria-pressed="false" class="btn rounded-full bg-accent w-10 h-10 items-center"><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" fill="#FDFCF8"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <title>accessibility-circle</title> <g id="Layer_2" data-name="Layer 2"> <g id="invisible_box" data-name="invisible box"> <rect width="48" height="48" fill="none"></rect> </g> <g id="Layer_6" data-name="Layer 6"> <g> <path d="M24,2A22,22,0,1,0,46,24,21.9,21.9,0,0,0,24,2Zm0,40A18,18,0,1,1,42,24,18.1,18.1,0,0,1,24,42Z"></path> <circle cx="24" cy="13" r="3"></circle> <path d="M35,17H13a2,2,0,0,0,0,4h7v4.8l-2,9.8A2.1,2.1,0,0,0,19.6,38H20a2.1,2.1,0,0,0,2-1.6L23.8,27h.4L26,36.4A2.1,2.1,0,0,0,28,38h.4A2.1,2.1,0,0,0,30,35.6l-2-9.8V21h7a2,2,0,0,0,0-4Z"></path> </g> </g> </g> </g></svg></buttton>
             <button class="flex items-center size-8 md:hidden">
                 <svg data-nav-toggle-icon-open="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M4 6h16M4 12h16M4 18h16"></path></svg>
@@ -42,31 +52,19 @@
     <main  class="grid grid-cols-1 gap-4 px-4 py-10 md:grid-cols-2 md:gap-6 md:px-16 items-center justify-center bg-background">
         <div class="md:flex md:flex-col md:gap-6">
             <p class="uppercase font-bold font-sans text-dark-blue-400 text-xs">- Digital support, made digital</p>
-            <p class="font-display text-h1 leading-12">Your independence <span class="font-bold">starts now!</span></p>
+            <p class="font-display text-h1 leading-12 text-text">Your independence <span class="font-bold text-accent">starts now!</span></p>
             <div class="flex flex-col gap-10">
                 <p class="font-sans text-body-md text-dark-blue-400">Care and support designed for independence and confidence with technology.</p>
-                <div class="flex flex-col gap-4 md:flex-row items-center">
-                    <a href="process.html" class="bg-blue-400 border-2 border-dark-blue-400 rounded-full font-sans font-bold text-body-md md:font-medium md:text-h4 text-center text-cream-500 py-3 px-4 md:py-2 px-5 text-wrap cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-blue-100 rounded-full px-5 py-1 hover:text-text active:bg-blue-100 focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-dark-blue-500">
+                <div class="flex flex-col gap-4 md:flex-row items-center items-stretch">
+                    <a href="process.html" class="bg-contrast rounded-full font-sans font-bold text-text text-h4 md:font-medium md:text-h4 text-center text-cream-500 py-3 px-4 md:py-2 px-5 text-wrap cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-blue-100 rounded-full px-5 py-1 hover:text-text active:bg-blue-100 focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-dark-blue-500">
                             Request support
                     </a>
-                    <a href="" class="font-sans text-center underline underline-offset-8 cursor-pointer transition duration-120 motion-reduce:transition-none hover:font-bold rounded-full px-5 py-1 hover:text-text focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-dark-blue-500">Explore our services</a>
+                    <a href="" class="font-sans text-center text-text text-body-md font-bold cursor-pointer transition duration-120 motion-reduce:transition-none hover:font-bold rounded-full px-5 py-1 hover:text-text focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-dark-blue-500">Explore our services</a>
                 </div>
             </div>
         </div>
-        <img src="images/smiling_group.jpg" alt="A group of people smiling to the camera" class="rounded-4xl h-80 mt-5 md:h-150 object-cover">
+        <img src="images/smiling_group.jpg" alt="A group of people smiling to the camera" class="rounded-4xl h-80 mt-5 md:h-150 object-cover dark:brightness-85">
     </main>
-    <!-- <footer class="mt-auto bg-dark-blue-500 text-cream-500 p-4 ">
-        <div class="flex flex-col justify-center items-center flex-wrap gap-4 text-cream-500">
-            <a href="" class="flex flex-wrap items-center gap-2 text-body xl:text-h2">
-                <div src="" alt="" class="rounded-sm bg-background w-5 h-5"></div>
-                <p class="font-heading font-bold" >My App</p>
-            </a>
-            <ul class="flex flex-col items-center justify-center gap-4 text-body xl:text-h2">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="process.html">Process</a></li>
-                <li><a href="how-it-works.html">How it works</a></li>
-            </ul>
-        </div>
-    </footer> -->
+    <script src="assets/theme.js" defer></script>
 </body>
 </html>
