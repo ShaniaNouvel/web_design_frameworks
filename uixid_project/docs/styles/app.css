@@ -16,6 +16,7 @@
    --color-cream-600: #E9E7DF;
    --color-orange-500: #F07E05;
 
+   --color-dark-text: var(--color-dark-blue-600);
    --color-text: var(--color-dark-blue-500);
    --color-subtext: var(--color-dark-blue-400);
    --color-background: var(--color-cream-500);
@@ -47,6 +48,6 @@
 
 @layer components {
    .hoverBtn {
-      @apply font-sans font-bold cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-text rounded-full px-5 py-1 hover:text-text active:bg-blue-600 focus-visible:outline-3 focus-visible:outline-offset-3
+      @apply bg-contrast font-sans font-bold text-dark-text text-body-md md:font-medium text-center rounded-full text-background py-3 px-4 md:py-2 px-5 text-wrap cursor-pointer transition duration-120 motion-reduce:transition-none rounded-full px-5 py-1 hover:bg-text hover:text-background active:bg-text active:text-background focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-text
    }
 }
