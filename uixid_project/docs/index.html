@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,17 +49,19 @@
             </button>
         </nav>
     </header>
-    <main  class="grid grid-cols-1 gap-4 px-4 py-10 md:grid-cols-2 md:gap-6 md:px-16 items-center justify-center bg-background">
-        <div class="flex flex-col gap-4 md:gap-6">
+    <main  class="overflow-hidden grid grid-cols-1 gap-4 px-4 py-10 md:grid-cols-2 md:gap-6 md:px-16 items-center justify-center bg-background">
+        <div class="flex flex-col gap-10 md:gap-6">
             <div class="flex flex-col gap-4">
-                <p class="uppercase font-bold font-sans text-dark-blue-400 text-xs">- Digital support, made digital</p>
-                <p class="font-display text-h1 leading-12 text-text">
-                    Your independence <span class="font-bold text-accent">starts now!</span>
+                <div class="flex flex-col gap-6">
+                    <p class="uppercase font-bold font-sans text-dark-blue-400 text-body-sm">- Digital support, made digital</p>
+                    <p class="font-display text-h1 leading-12 text-text">
+                        Your independence <span class="font-bold text-accent">starts now!</span>
+                    </p>
+                </div>
+                <p class="font-sans text-body-md text-dark-blue-400">
+                    Care and support designed for independence and confidence with technology.
                 </p>
             </div>
-            <p class="font-sans text-body-md text-dark-blue-400">
-                Care and support designed for independence and confidence with technology.
-            </p>
             <div class="flex flex-col gap-10">
                 <div class="flex flex-col gap-4 md:flex-row items-center items-stretch">
                     <a href="process.html" class="hoverBtn">
@@ -72,11 +74,10 @@
             </div>
         </div>
         <img src="images/smiling_group.jpg" alt="A group of people smiling to the camera" class="rounded-4xl h-80 mt-5 md:h-150 object-cover dark:brightness-85">
-        <hr class="mt-5 bg-divider">
         <div class="flex flex-col gap-4 py-10 md:gap-6">
             <div class="flex flex-col gap-3">
                 <div class="flex flex-col gap-4">
-                    <p class="uppercase font-bold font-sans text-dark-blue-400 text-xs text-center">
+                    <p class="uppercase font-bold font-sans text-dark-blue-400 text-body-sm text-center">
                         - Welcome to support crew -
                     </p>
                     <p class="font-display text-h3/8 text-text text-center">
@@ -96,7 +97,6 @@
                         Support Crew is here for you!
                     </p>
                     <p class="font-sans text-body-md text-background whitespace-pre-line">If you feel lost when navigating websites or even frustrated with technology? That’s ok, you are not alone! 
-                    
                         Support Crew is here to help you!
                     </p>
                 </div>
@@ -108,7 +108,7 @@
         </div>
         <div class="flex flex-col gap-4 py-2 mt-10 md:gap-6">
             <div class="flex flex-col gap-4">
-                <p class="uppercase font-bold font-sans text-subtext textbody-sm">
+                <p class="uppercase font-bold font-sans text-subtext text-body-sm">
                     - Our team
                 </p>
                 <p class="font-display text-h2/10 text-text text-balance">
@@ -118,46 +118,43 @@
             <p class="font-sans text-body-md text-dark-blue-400">
                 Care and support designed for independence and confidence with technology.
             </p>
-            <div class="flex flex-col gap-4 md:flex-row items-center items-stretch">
+            <div class="flex flex-col gap-4 md:flex-row items-center items-stretch text-body-sm">
                 <a href="process.html" class="hoverBtn">
                     Meet our team
                 </a>
             </div>
             <img src="images/team_image_1.png" alt="A group of people smiling to the camera" class="rounded-4xl h-80 mt-5 md:h-150 object-cover dark:brightness-85">
         </div>
-        
-    </main>
-    <div class="flex flex-col gap-4 px-10 py-4 bg-divider md:gap-6">
-        <p class="font-display text-h2/9 py-8 text-text text-center text-balance">
-            Hear from our <span class="font-bold text-blue-600">Crew members</span>
-        </p>
-        <div class="flex flex-col gap-10">
-            <div class="flex flex-col gap-3 items-center">
-                <img src="images/crew_image_1.png" alt="A group of people smiling to the camera" class="rounded-full h-24 w-24 border border-4 md:h-150 object-cover dark:brightness-85">
-                <p class="font-sans text-h3 font-bold text-text">
-                    Gabbi
-                </p>
-                <p class="font-sans text-body-md text-subtext">
-                    "Quote here"
-                </p>
-            </div>
-            <div class="flex flex-col gap-3 items-center">
-                <img src="images/crew_image_2.png" alt="A group of people smiling to the camera" class="rounded-full h-24 w-24 border border-4 md:h-150 object-cover dark:brightness-85">
-                <p class="font-sans text-h3 font-bold text-text">
-                    Marco
-                </p>
-                <p class="font-sans text-body-md text-subtext">
-                    "Quote here"
-                </p>
-            </div>
-            <div class="flex flex-col gap-4 md:flex-row items-center items-stretch">
-                <a href="process.html" class="hoverBtn">
-                    Read more
-                </a>
+        <div class="flex flex-col gap-4 px-10 -mx-10 py-4 bg-divider md:gap-6">
+            <p class="font-display text-h2/9 py-8 text-text text-center text-balance">
+                Hear from our <span class="font-bold text-blue-600">Crew members</span>
+            </p>
+            <div class="flex flex-col gap-10">
+                <div class="flex flex-col gap-3 items-center">
+                    <img src="images/crew_image_1.png" alt="A group of people smiling to the camera" class="rounded-full h-24 w-24 border border-4 md:h-150 object-cover dark:brightness-85">
+                    <p class="font-sans text-h3 font-bold text-text">
+                        Gabbi
+                    </p>
+                    <p class="font-sans text-body-md text-subtext">
+                        "Quote here"
+                    </p>
+                </div>
+                <div class="flex flex-col gap-3 items-center">
+                    <img src="images/crew_image_2.png" alt="A group of people smiling to the camera" class="rounded-full h-24 w-24 border border-4 md:h-150 object-cover dark:brightness-85">
+                    <p class="font-sans text-h3 font-bold text-text">
+                        Marco
+                    </p>
+                    <p class="font-sans text-body-md text-subtext">
+                        "Quote here"
+                    </p>
+                </div>
+                <div class="flex flex-col gap-4 md:flex-row items-center items-stretch">
+                    <a href="process.html" class="hoverBtn">
+                        Read more
+                    </a>
+                </div>
             </div>
         </div>
-    </div>
-    <section class="grid grid-cols-1 gap-4 px-4 py-10 md:grid-cols-2 md:gap-6 md:px-16 items-center justify-center bg-background">
         <div class="flex flex-col gap-4 md:gap-6">
             <img src="images/environment_image_1.png" alt="A group of people smiling to the camera" class="rounded-4xl h-80 mb-5 md:h-150 object-cover dark:brightness-85">
             <div class="flex flex-col gap-4">
@@ -190,20 +187,41 @@
                 </button>
             </div>
         </div>
-    </section>
-    <footer class="py-10 bg-divider text-text p-4">
-        <div class="flex flex-col justify-center items-center flex-wrap gap-4">
+    </main>
+    <footer class="py-10 px-5 bg-divider text-text p-4 flex flex-col flex-wrap gap-8 justify-center">
+        <div class="flex flex-col gap-2 ">
             <a href="index.html" class="flex flex-wrap items-center gap-2" aria-current="page">
                 <div src="" alt="" class="rounded-sm bg-accent w-5 h-5"></div>
-                <p class="font-display text-h2 md:text-h2 font-semibold">Support Crew</p>
+                <p class="font-display text-h2 text-left md:text-h2 font-semibold">Support Crew</p>
             </a>
-            <p class="font-sans text-body-sm text-text text-balance">
+            <p class="font-sans text-h4 text-text text-left">
                 A community that believes technology is for all.
             </p>
-            <ul class="flex flex-col items-center justify-center gap-4 text-xl">
-                <li><a href="index.html">Home</a></li>
+        </div>
+        <div class="flex flex-col gap-4">
+            <p class="font-sans text-h4 font-bold text-text">Explore</p>
+            <ul class="flex flex-col justify-center gap-4 text-body-md text-left">
+                <li><a href="request-support.html">Request support</a></li>
+                <li><a href="wip.html">Services</a></li>
+                <li><a href="wip.html">About us</a></li>
                 <li><a href="process.html">Process</a></li>
-                <li><a href="how-it-works.html">How it works</a></li>
+            </ul>
+        </div>
+        <div class="flex flex-col gap-4">
+            <p class="font-sans text-h4 font-bold text-text">Reach us</p>
+            <ul class="flex flex-col justify-center gap-4 text-body-md text-left">
+                <li>132, Mountain View Park, Dundrum, Dublin</li>
+                <li>(012) 345 6789</li>
+                <li>supportcrew@gmail.com</li>
+            </ul>
+        </div>
+        <hr class="-mx-5">
+        <div class="flex flex-col gap-4">
+            <p class="font-sans text-body-md font-bold text-text">© 2026 Support Crew. All rights reserved.</p>
+            <ul class="flex gap-4 text-body-md text-left flex-wrap">
+                <li>Terms of Service</li>
+                <li>Private Policy</li>
+                <li>Cookie Policy</li>
             </ul>
         </div>
     </footer>
