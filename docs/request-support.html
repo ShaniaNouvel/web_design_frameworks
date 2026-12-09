@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/app.css" />
+
+    <title>Request Support</title>
+</head>
+<body>
+    <!-- header -->
+    <header class="site-header mx-auto overflow-hidden flex items-center justify-between py-3 px-4 md:px-16 border-b-2 border-dark-blue-500 bg-background text-text">   
+        <a href="index.html" class="flex items-center gap-2" aria-current="page">
+            <div src="" alt="" class="rounded-sm bg-accent w-5 h-5"></div>
+            <p class="font-display text-h3 md:text-h2 font-bold">Support Crew</p>
+        </a>
+
+        <!-- desktop nav -->
+        <nav class="hidden md:flex md:flex-row md:flex-wrap md:gap-4">
+            <div>
+                <ul class="flex">
+                    <li><a href="index.html" aria-current="page" class="navHover underline underline-offset-8">Home</a></li>
+                    <li><a href="process.html" class="navHover">Process</a></li>
+                    <li><a href="" class="navHover">Resources</a></li>
+                    <li><a href="" class="navHover">About Us</a></li>
+                    <li><a href="" class="navHover">Contact</a></li>
+                </ul>
+            </div>
+            <button>
+                <a href="process.html" class="hoverBtn ">
+                    Request support
+                </a>
+            </button>
+        </nav>
+
+        <!-- mobile nav -->
+        <button class="flex items-center size-8 md:hidden">
+            <svg data-nav-toggle-icon-open="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+    </header>
+    <main class="site-main mx-auto overflow-hidden">
+        <div class="relative">
+            <buttton type="button" data-theme-toggle aria-pressed="false" class="btn rounded-full bg-accent w-15 h-15 items-center fixed right-15 bottom-10"><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" fill="#FDFCF8"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><title>accessibility-circle</title> <g id="Layer_2" data-name="Layer 2"> <g id="invisible_box" data-name="invisible box"> <rect width="48" height="48" fill="none"></rect> </g> <g id="Layer_6" data-name="Layer 6"> <g> <path d="M24,2A22,22,0,1,0,46,24,21.9,21.9,0,0,0,24,2Zm0,40A18,18,0,1,1,42,24,18.1,18.1,0,0,1,24,42Z"></path> <circle cx="24" cy="13" r="3"></circle> <path d="M35,17H13a2,2,0,0,0,0,4h7v4.8l-2,9.8A2.1,2.1,0,0,0,19.6,38H20a2.1,2.1,0,0,0,2-1.6L23.8,27h.4L26,36.4A2.1,2.1,0,0,0,28,38h.4A2.1,2.1,0,0,0,30,35.6l-2-9.8V21h7a2,2,0,0,0,0-4Z"></path> </g> </g> </g> </g></svg></buttton>
+        </div>
+        <section class="grid grid-cols-1 gap-4 px-4 py-3 items-center justify-center bg-background">
+            <section aria-labelledby="hero" class="text-balance mdGridCol-2 md:py-10">
+                <div class="flex flex-col gap-4 md:gap-12">
+                    <div class="flex flex-col gap-4 md:gap-7">
+                        <p class="tag">- Digital support, made digital</p>
+                        <p class="font-display text-h1 leading-12 text-text font-medium md:text-display">
+                            Request <span class="font-bold text-accent">Support</span>
+                        </p>
+                        <p class="font-sans text-body-md/6 md:text-h3 text-dark-blue-400">
+                            We are here to support you in your technology needs. Feel free to contact us whenever and however you feel comfortable with. We are here for you.
+                        </p>
+                    </div>
+                </div>
+                <img src="images/smiling_group.jpg" alt="A group of people smiling to the camera" class="rounded-4xl h-80 mt-5 md:h-150 object-cover dark:brightness-85">
+            </section>
+            <section aria-labelledby="welcome" class="md:py-20 flex flex-col gap-10">
+                <div class="flex flex-col gap-4 md:gap-6 md:text-balance">
+                    <div class="flex flex-col gap-3">
+                        <div class="flex flex-col gap-4">
+                            <p class="font-display text-h2 text-text font-medium md:text-display">
+                                Send a <span class="font-bold text-accent">message</span>
+                            </p>
+                        </div>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Feel free to send as a message with all your queries below, and we will get back to you in 3 working days.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-7">
+                    <div class="flex flex-col gap-2">
+                        <p class="font-sans text-text text-body-md font-medium">
+                            Full name <span class="text-red-500">*</span>
+                        </p>
+                        <input class="w-full h-12 bg-transparent placeholder:text-subtext text-text text-body-sm border border-slate-200 rounded-lg px-3 py-2 transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 focus:shadow" 
+                        placeholder="Eg. Jane Doe">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-sans text-text text-body-md font-medium">
+                            Phone number <span class="text-red-500">*</span>
+                        </p>
+                        <input class="w-full h-12 bg-transparent placeholder:text-subtext text-text text-body-sm border border-slate-200 rounded-lg px-3 py-2 transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 focus:shadow" 
+                        placeholder="Eg. 012 234 56789">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-sans text-text text-body-md font-medium">
+                            Email
+                        </p>
+                        <input class="w-full h-12 bg-transparent placeholder:text-subtext text-text text-body-sm border border-slate-200 rounded-lg px-3 py-2 transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 focus:shadow" 
+                        placeholder="Eg. examplemail@gmail.com">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-sans text-text text-body-md font-medium">
+                            Subject
+                        </p>
+                        <input class="w-full h-12 bg-transparent placeholder:text-subtext text-text text-body-sm border border-slate-200 rounded-lg px-3 py-2 transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 focus:shadow" 
+                        placeholder="Eg. Need help using my bank app">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-sans text-text text-body-md font-medium">
+                            Message 
+                        </p>
+                        <textarea class="w-full h-25 bg-transparent placeholder:text-subtext text-text text-body-sm border border-slate-200 rounded-lg px-3 py-2 transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 focus:shadow" 
+                        placeholder="Write your message here..."></textarea>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4 md:flex-row items-center items-stretch">
+                    <a href="process.html" class="hoverBtn text-h4">
+                        Submit
+                    </a>
+                </div>
+            </section>
+            <section aria-labelledby="action" class="md:pb-20 md:mt-10 md:text-balance md:grid md:grid-cols-1 md:px-16 md:items-center ">
+                <div class="flex flex-col gap-4 md:gap-6">
+                    <div class="bg-accent rounded-4xl py-20 px-5 mt-10 flex flex-col gap-20 md:flex-row md:gap-10 md:justify-between">
+                        <div class="flex flex-col gap-5">
+                            <p class="uppercase font-bold font-sans text-background text-body-sm font-light">
+                            - Ready when you are
+                            </p>
+                            <p class="font-display text-h2/9 text-background text-balance font-light md:text-display/14">
+                                Your journey starts <br> with <span class="font-bold">one simple conversation</span>
+                            </p>
+                        </div>
+                        <div class="flex flex-col gap-4 mt-5 md:flex-row items-center ">
+                            <a href="process.html" class="hoverBtn">
+                                Request support
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+    <footer class="py-10 px-5 bg-divider text-text p-4 flex flex-col flex-wrap gap-8 justify-center">
+        <div class="flex flex-col gap-2 ">
+            <a href="index.html" class="flex flex-wrap items-center gap-2" aria-current="page">
+                <div src="" alt="" class="rounded-sm bg-accent w-5 h-5"></div>
+                <p class="font-display text-h2 text-left md:text-h2 font-semibold">Support Crew</p>
+            </a>
+            <p class="font-sans text-h4 text-text text-left">
+                A community that believes technology is for all.
+            </p>
+        </div>
+        <div class="flex flex-col gap-4">
+            <p class="font-sans text-h4 font-bold text-text">Explore</p>
+            <ul class="flex flex-col justify-center gap-4 text-body-md text-left">
+                <li><a href="request-support.html">Request support</a></li>
+                <li><a href="wip.html">Services</a></li>
+                <li><a href="wip.html">About us</a></li>
+                <li><a href="process.html">Process</a></li>
+            </ul>
+        </div>
+        <div class="flex flex-col gap-4">
+            <p class="font-sans text-h4 font-bold text-text">Reach us</p>
+            <ul class="flex flex-col justify-center gap-4 text-body-md text-left">
+                <li>132, Mountain View Park, Dundrum, Dublin</li>
+                <li>(012) 345 6789</li>
+                <li>supportcrew@gmail.com</li>
+            </ul>
+        </div>
+        <hr class="-mx-5">
+        <div class="flex flex-col gap-4">
+            <p class="font-sans text-body-md font-bold text-text">© 2026 Support Crew. All rights reserved.</p>
+            <ul class="flex gap-4 text-body-md text-left flex-wrap">
+                <li>Terms of Service</li>
+                <li>Private Policy</li>
+                <li>Cookie Policy</li>
+            </ul>
+        </div>
+    </footer>
+    <script src="assets/theme.js" defer></script>
+</body>
+</html>

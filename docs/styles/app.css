@@ -15,7 +15,8 @@
    --color-cream-500: #FDFCF8; 
    --color-cream-600: #E9E7DF;
    --color-orange-500: #F07E05;
-
+   --color-red-500: #DC0000;
+   
    --color-dark-text: var(--color-dark-blue-600);
    --color-text: var(--color-dark-blue-500);
    --color-subtext: var(--color-dark-blue-400);
@@ -48,6 +49,18 @@
 
 @layer components {
    .hoverBtn {
-      @apply bg-contrast font-sans font-bold text-dark-text text-body-md md:font-medium text-center rounded-full text-background py-3 px-4 md:py-2 px-5 text-wrap cursor-pointer transition duration-120 motion-reduce:transition-none rounded-full px-5 py-1 hover:bg-text hover:text-background active:bg-text active:text-background focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-text
+      @apply bg-contrast font-sans font-bold text-dark-text text-body-md text-center rounded-full text-background py-3 px-4 md:py-2 px-5 text-wrap cursor-pointer transition duration-120 motion-reduce:transition-none rounded-full px-5 py-1 hover:bg-text hover:text-background active:bg-text active:text-background focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-text;
    }
-}
+
+   .navHover {
+      @apply font-sans font-bold cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-accent px-5 py-1 hover:text-text active:text-text underline-offset-8 font-sans font-bold cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-accent px-5 py-1 hover:text-text active:bg-accent focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-background focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-background;
+   }
+   
+   .mdGridCol-2 {
+      @apply md:grid md:grid-cols-2 md:gap-6 md:px-16 md:items-center;
+   }
+
+   .tag {
+      @apply uppercase font-bold font-sans text-dark-blue-400 text-body-xs md:text-body-md;
+   }
+}  
