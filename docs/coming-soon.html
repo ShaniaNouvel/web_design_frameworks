@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/app.css" />
+
+    <title>Coming Soon</title>
+</head>
+<body>
+    <!-- header -->
+    <header class="site-header mx-auto overflow-hidden flex items-center justify-between py-3 px-4 md:px-16 border-b-2 border-dark-blue-500 bg-background text-text">   
+        <a href="index.html" class="flex items-center gap-2" aria-current="page">
+            <div src="" alt="" class="rounded-sm bg-accent w-5 h-5"></div>
+            <p class="font-display text-h3 md:text-h2 font-semibold">Support Crew</p>
+        </a>
+
+        <!-- desktop nav -->
+        <nav class="hidden md:flex md:flex-row md:flex-wrap md:gap-4">
+            <div>
+                <ul class="flex">
+                    <li><a href="index.html" aria-current="page" class="navHover underline underline-offset-8">Home</a></li>
+                    <li><a href="process.html" class="navHover">Process</a></li>
+                    <li><a href="" class="navHover">Resources</a></li>
+                    <li><a href="" class="navHover">About Us</a></li>
+                    <li><a href="" class="navHover">Contact</a></li>
+                </ul>
+            </div>
+            <button>
+                <a href="request-support.html" class="hoverBtn ">
+                    Request support
+                </a>
+            </button>
+        </nav>
+
+        <!-- mobile nav -->
+        <button class="flex items-center size-8 md:hidden">
+            <svg data-nav-toggle-icon-open="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+    </header>
+    <main class="site-main mx-auto overflow-hidden">
+        <div class="relative z-1">
+            <buttton type="button" data-theme-toggle aria-pressed="false" class="btn rounded-full bg-accent w-15 h-15 items-center fixed right-15 bottom-10"><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" fill="#FDFCF8"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><title>accessibility-circle</title> <g id="Layer_2" data-name="Layer 2"> <g id="invisible_box" data-name="invisible box"> <rect width="48" height="48" fill="none"></rect> </g> <g id="Layer_6" data-name="Layer 6"> <g> <path d="M24,2A22,22,0,1,0,46,24,21.9,21.9,0,0,0,24,2Zm0,40A18,18,0,1,1,42,24,18.1,18.1,0,0,1,24,42Z"></path> <circle cx="24" cy="13" r="3"></circle> <path d="M35,17H13a2,2,0,0,0,0,4h7v4.8l-2,9.8A2.1,2.1,0,0,0,19.6,38H20a2.1,2.1,0,0,0,2-1.6L23.8,27h.4L26,36.4A2.1,2.1,0,0,0,28,38h.4A2.1,2.1,0,0,0,30,35.6l-2-9.8V21h7a2,2,0,0,0,0-4Z"></path> </g> </g> </g> </g></svg></buttton>
+        </div>
+        <section class="grid grid-cols-1 gap-4 px-4 py-3 items-center md:justify-items-center bg-background">
+            <section aria-labelledby="hero" class="mdGridCol-2 flex py-20 md:py-10 md:gap-5 md:px-16 md:items-center md:p-20">
+                <div class="flex flex-col gap-4 md:gap-5 md:w-151 md:items-center">
+                    <div class="flex flex-col gap-4 md:gap-7 py-5 md:items-center md:text-center">
+                        <p class="font-display text-h1 leading-12 text-text font-medium md:text-display">
+                            Coming <span class="font-bold text-accent">Soon!</span>
+                        </p>
+                        <p class="font-sans text-body-md/6 md:text-h4 text-dark-blue-400">
+                            This page is still in progress, please check our other pages in the meantime. Thank you for your patience.
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-10 py-10 md:py-0">
+                        <div class="flex flex-col gap-4 md:gap-3 md:flex-row items-center items-stretch">
+                            <a href="index.html" class="hoverBtn md:w-55">
+                                Home
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+    <footer class="py-10 px-5 bg-divider text-text p-4 flex flex-col flex-wrap gap-8 justify-center md:p-20">
+        <div class="md:flex md:gap-30 md:mb-20">
+            <div class="flex flex-col gap-2 ">
+                <a href="index.html" class="flex flex-wrap items-center gap-2" aria-current="page">
+                    <div src="" alt="" class="rounded-sm bg-accent w-5 h-5"></div>
+                    <p class="font-display text-h2 text-left md:text-h2 font-semibold">Support Crew</p>
+                </a>
+                <p class="font-sans text-h4 text-text text-left">
+                    A community that believes technology is for all.
+                </p>
+            </div>
+            <div class="md:flex md:gap-20">
+                <div class="flex flex-col gap-4">
+                    <p class="font-sans text-h4 font-bold text-text">Explore</p>
+                    <ul class="flex flex-col justify-center gap-4 text-body-md text-left">
+                        <li><a href="request-support.html">Request support</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="coming-soon.html">Services</a></li>
+                    </ul>
+                </div>
+                <div class="hidden md:flex md:flex-col md:gap-4">
+                    <p class="font-sans text-h4 font-bold text-text">Explore</p>
+                    <ul class="flex flex-col justify-center gap-4 text-body-md text-left">
+                        <li><a href="coming-soon.html">About us</a></li>
+                        <li><a href="coming-soon.html">Contact</a></li>
+                        <li><a href="coming-soon.html">Stories</a></li>
+                    </ul>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <p class="font-sans text-h4 font-bold text-text">Reach us</p>
+                    <ul class="flex flex-col justify-center gap-4 text-body-md text-left">
+                        <li>Dublin, City Centre</li>
+                        <li>(012) 345 6789</li>
+                        <li>supportcrew@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr class="-mx-5">
+        <div class="flex flex-col gap-4 md:flex-row md:justify-between">
+            <p class="font-sans text-body-md font-bold text-text">© 2026 Support Crew. All rights reserved.</p>
+            <ul class="flex gap-4 text-body-md text-left flex-wrap">
+                <li>Terms of Service</li>
+                <li>|</li>
+                <li>Private Policy</li>
+                <li>|</li>
+                <li>Cookie Policy</li>
+            </ul>
+        </div>
+    </footer>
+    <script src="assets/theme.js" defer></script>
+</body>
+</html>
