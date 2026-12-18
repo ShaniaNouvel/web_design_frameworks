@@ -2,84 +2,400 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <script>
+        try {
+            var saved = localStorage.getItem("theme");
+            document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+        } catch (e) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
 
     <link rel="stylesheet" href="assets/app.css" />
 
     <title>Process</title>
 </head>
 <body>
-    <header>   
-        <nav class="flex flex-wrap items-center justify-between py-3 px-4 md:px-16 border-b-2 border-dark-blue-500 bg-dark-blue-500 text-cream-500 ">
-            <a href="index.html" class="flex flex-wrap items-center gap-2" aria-current="page">
-                <div src="" alt="" class="rounded-sm bg-cream-500 w-5 h-5"></div>
-                <p class="font-display text-h3 md:text-h2 font-bold">Support Crew</p>
-            </a>
-            <div class="hidden md:inline">
-                <ul class="flex ">
-                    <li><a href="index.html" class="font-sans font-bold cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-blue-100 rounded-full px-5 py-1 hover:text-text active:bg-blue-100 focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-cream-500">Home</a></li>
-                    <li><a href="process.html" aria-current="page" class="underline underline-offset-8 font-sans font-bold cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-blue-100 rounded-full px-5 py-1 hover:text-text active:bg-blue-100 focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-cream-500">Process</a></li>
-                    <li><a href="" class="font-sans font-bold cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-blue-100 rounded-full px-5 py-1 hover:text-text active:bg-blue-100 focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-cream-500">Resources</a></li>
-                    <li><a href="" class="font-sans font-bold cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-blue-100 rounded-full px-5 py-1 hover:text-text active:bg-blue-100 focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-cream-500">About Us</a></li>
-                    <li><a href="" class="font-sans font-bold cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-blue-100 rounded-full px-5 py-1 hover:text-text active:bg-blue-100 focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-cream-500">Contact</a></li>
-                    <li class="ml-2">
-                        <a href="process.html" class="bg-blue-400 border-2 border-dark-blue-400 rounded-full font-sans font-bold text-body-md text-center text-text py-2 px-5 text-wrap cursor-pointer transition duration-120 motion-reduce:transition-none hover:bg-blue-100 rounded-full px-5 py-1 hover:text-text active:bg-blue-100 focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-cream-500">
-                            Request support
-                        </a>
-                    </li>
+    <!-- header -->
+    <header class="site-header mx-auto overflow-hidden flex items-center justify-between py-3 px-4 md:px-16 border-b-2 border-dark-blue-500 bg-background text-text">   
+        <a href="index.html" class="flex items-center gap-2" aria-current="page">
+            <div src="" alt="" class="rounded-sm bg-accent w-5 h-5"></div>
+            <p class="font-display text-h3 md:text-h2 font-semibold">Support Crew</p>
+        </a>
+
+        <!-- desktop nav -->
+        <nav class="hidden md:flex md:flex-row md:flex-wrap md:gap-4">
+            <div>
+                <ul class="flex">
+                    <li><a href="index.html" aria-current="page" class="navHover underline underline-offset-8">Home</a></li>
+                    <li><a href="process.html" class="navHover">Process</a></li>
+                    <li><a href="" class="navHover">Resources</a></li>
+                    <li><a href="" class="navHover">About Us</a></li>
+                    <li><a href="" class="navHover">Contact</a></li>
                 </ul>
             </div>
-            <button class="flex items-center size-8 md:hidden">
-                <svg data-nav-toggle-icon-open="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            <button>
+                <a href="request-support.html" class="hoverBtn ">
+                    Request support
+                </a>
             </button>
         </nav>
+
+        <!-- mobile nav -->
+        <button class="flex items-center size-8 md:hidden">
+            <svg data-nav-toggle-icon-open="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
     </header>
-    <main  class="grid grid-cols-1 gap-4 px-4 py-10 md:grid-cols-2 md:gap-6 md:px-16 items-center justify-center bg-background">
-        <div class="md:flex md:flex-col md:gap-6">
-            <p class="font-display text-h1 leading-12 font-bold">Process</p>
-            <div class="flex flex-col gap-10">
-                <ul>
-                    <li>
-                        <p class="font-display font-bold text-h3 text-blue-400">Moodboard</p>
-                        <a href="https://pin.it/4GhBQUmm5" class="hoverBtn focus-visible:outline-dark-blue-500 text-body-md text-dark-blue-400 underline">Pinterest References</a>
-                    </li>
-                    <li>
-                        <p class="font-display font-bold text-h3 text-blue-400">UX Case Study</p>
-                        <a href="https://www.figma.com/board/Czl7Nn4aqGVlRy6awN3nNN/UXIXD-Class?node-id=259-753&t=od8zDA89NNq43rEM-1" class="hoverBtn text-body-md text-dark-blue-400 underline">Figjam with my Case study</a>
-                    </li>
-                    <li>
-                        <p class="font-display font-bold text-h3 text-blue-400">Design Systems</p>
-                        <div class="flex">
-                            <img src="images/color_system.png" alt="Image of a color palette of blues and greys" class="rounded-4xl h-80 mt-5 md:h-150 object-cover">
-                            <img src="images/font_system.png" alt="Image of different fonts" class="rounded-4xl h-80 mt-5 object-cover">
-                        </div>
-                    </li>
-                    <li>
-                        <p class="font-display font-bold text-h3 text-blue-400">How it changed</p>
-                        <p class="font-sans text-dark-blue-400">I had changed the overall design a couple times over the past couple weeks.</p>
-                        <p class="font-sans text-dark-blue-400">I had began introducing responsive design as well.</p>
-                    </li>
-                </ul>
+    <main class="site-main mx-auto overflow-hidden">
+        <div class="relative">
+            <buttton type="button" data-theme-toggle aria-pressed="false" class="btn rounded-full bg-accent w-15 h-15 items-center fixed right-15 bottom-10"><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" fill="#FDFCF8"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><title>accessibility-circle</title> <g id="Layer_2" data-name="Layer 2"> <g id="invisible_box" data-name="invisible box"> <rect width="48" height="48" fill="none"></rect> </g> <g id="Layer_6" data-name="Layer 6"> <g> <path d="M24,2A22,22,0,1,0,46,24,21.9,21.9,0,0,0,24,2Zm0,40A18,18,0,1,1,42,24,18.1,18.1,0,0,1,24,42Z"></path> <circle cx="24" cy="13" r="3"></circle> <path d="M35,17H13a2,2,0,0,0,0,4h7v4.8l-2,9.8A2.1,2.1,0,0,0,19.6,38H20a2.1,2.1,0,0,0,2-1.6L23.8,27h.4L26,36.4A2.1,2.1,0,0,0,28,38h.4A2.1,2.1,0,0,0,30,35.6l-2-9.8V21h7a2,2,0,0,0,0-4Z"></path> </g> </g> </g> </g></svg></buttton>
+        </div>
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-4 px-4 py-3 items-center justify-center bg-background">
+            <section aria-labelledby="hero" class="text-balance mdGridCol-2 md:py-10">
+                <div class="flex flex-col gap-4 md:gap-12">
+                    <div class="flex flex-col gap-4 md:gap-7">
+                        <p class="tag">- process in creating, support crew</p>
+                        <p class="font-display text-h1 leading-12 text-text font-medium md:text-display">
+                            My process in creating <span class="font-bold text-accent">Support Crew</span>
+                        </p>
+                        <p class="font-sans text-body-md md:text-h3 text-dark-blue-400">
+                            Below I share my process in how I began researching, designing and creating my mock website service, Support Crew.
+                        </p>
+                    </div>
+                </div>
+                <img src="images/process_image_1.png" alt="A group of people smiling to the camera" class="rounded-4xl mt-5 md:h-150 object-cover dark:brightness-85">
+            </section>
+            <section aria-labelledby="welcome" class="md:py-20">
+                <div class="flex flex-col gap-4 md:gap-6 md:text-balance">
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h2 font-bold text-accent">
+                            Overview
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Starting with a quick overview of what my figjam and figma look like. Available to view in full in the links below.
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Figjam
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            I had used Figjam to layout all my work across the 12 weeks of my module. It contains all my research of my chosen user group, Low digital Literacy users, and shows all my evidence as to why I created Support Crew. It also showcases a brief overview of my design process.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Want a closer look? Click <span class="text-accent underline underline-offset-6 font-bold"><a href="https://www.figma.com/board/Czl7Nn4aqGVlRy6awN3nNN/UXIXD-Class?node-id=0-1&t=xIoWENKFyFCNWjnZ-1">here!</a></span>
+                        </p>
+                        <img src="images/process_image_2.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Figma
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            I had used Figma to design and prototype my service website Support Crew. It showcases my design process over the 12 weeks of my module. Containing all the different iterations and versions my website design went through.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Want a closer look? Click <span class="text-accent underline underline-offset-6 font-bold"><a href="https://www.figma.com/board/Czl7Nn4aqGVlRy6awN3nNN/UXIXD-Class?node-id=0-1&t=xIoWENKFyFCNWjnZ-1">here!</a></span>
+                        </p>
+                        <img src="images/process_image_3.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                </div>
+            </section>
+            <section aria-labelledby="welcome" class="md:py-20">
+                <div class="flex flex-col gap-4 md:gap-6 md:text-balance">
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h2 font-bold text-accent">
+                            Research <span class="text-text">| Weeks 1 - 3</span>
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            At the start of my process, I began with research which spans from weeks 1-3.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            During these weeks I had:
+                        </p>
+                        <ul class="list-disc list-inside font-sans text-body-md text-dark-blue-400">
+                            <li>Analyzed two different website flows.</li>
+                            <li>Researched on Low Digital Users</li>
+                            <li>Logged Evidence in Evidence Log</li>
+                        </ul>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Through these weeks, I gained a stronger idea of where to begin and what direction to take in relation to research and design.  
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Analyzing
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            For the first part of my process I had analyzed two different website flows. Where I had then determined different ui elements each site featured.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            I had noticed features such as:
+                        </p>
+                        <ul class="list-disc list-inside font-sans text-body-md text-dark-blue-400">
+                            <li>Icons alongside simple one word description</li>
+                            <li>Instructions clear with error messages</li>
+                            <li>Static images</li>
+                            <li>Inconsistent font sizes after redirects</li>
+                        </ul>
+                        <img src="images/process_image_4.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            User group
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            During this second week, I did some brief research to get a better understanding of my user group.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            My chosen User group is <span class="font-bold">Low Digital Literacy.</span> 
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Through my research Low Digital Literacy consists of both Elderly and Digital Immigrants.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Elderly would struggle with technology because of impairments or lack knowledge, not a fault of their own but due to lack of support.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Low digital users struggle with technology due to the lack of support and accessibility - In addition fear, mistrust and impairments play into their struggles.
+                        </p>
+                        <img src="images/process_image_5.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Evidence Log
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Week 3 was a busy week as I began my deeper research, going through various sources, academic and report papers. Including my own conducted interviews.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            During this week I filled out my evidence log, which is a excel spreadsheet filled with various evidence and resources of research I had done regarding my user group.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            I had found ample amount of research to help me get a better understanding of my user group and what struggles they face in relation to technology.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Ìn addition, during this week I created my interview questions and interview two individuals who fit my user group. 
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Want a closer look at my evidence log? Click <span class="text-accent underline underline-offset-6 font-bold"><a href="https://iadt-my.sharepoint.com/:x:/g/personal/n00254662_iadt_ie/IQA3XO9g_jvyT71Xd8jG-t2SAQ3uxCUIL_jB9E8pW_fG72k?e=WDPjvT">here!</a></span>
+                        </p>
+                        <img src="images/process_image_6.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                </div>
+            </section>
+            <section aria-labelledby="welcome" class="md:py-20">
+                <div class="flex flex-col gap-4 md:gap-6 md:text-balance">
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h2 font-bold text-accent">
+                            Insights <span class="text-text">| Weeks 4 - 5</span>
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Weeks 4 and 5 were busy weeks, as I began creating my insights.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            During these weeks I had created:
+                        </p>
+                        <ul class="list-disc list-inside font-sans text-body-md text-dark-blue-400">
+                            <li>Affinity Map</li>
+                            <li>Persona and Scenario</li>
+                            <li>Problem Statements</li>
+                            <li>Journey Map and User flow</li>
+                        </ul>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Through these weeks, I began solidifying a struggle to focus on and created a persona to help build my idea in solving my user groups struggles.
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Affinity Map
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            I began week 4 by creating my affinity map using my research from my evidence log.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            I had split my research into 4 clusters:
+                        </p>
+                        <ul class="list-disc list-inside font-sans text-body-md text-dark-blue-400">
+                            <li>Support</li>
+                            <li>Assisted Learning</li>
+                            <li>Age Inclusive/Accessible Design</li>
+                            <li>Autonomy.</li>
+                        </ul>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            After splitting my research, each cluster has an accompanied insight. These insights then guided me to understand what struggles my user group my be facing.
+                        </p>
+                        <img src="images/process_image_7.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                        <img src="images/process_image_8.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Persona
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Using my affinity map I created my persona. Introducing Judith an 85 year old, retired woman. We follow Judith, who is an elderly in her scenario, who struggles understanding online services such as online banking and hopes to regain her autonomy by learning how they work
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            By creating Judith it allows me to step into the shoes of my user group and understand their struggles.
+                        </p>
+                        <img src="images/process_image_9.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                        <img src="images/process_image_10.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Problem Statements
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            With the help of my affinity Map, I created my problem statements. Which highlighted three struggles that my user group goes through and why. I had also made ‘How might we?’ questions, which were created using my problem statements.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            During this week I filled out my evidence log, which is a excel spreadsheet filled with various evidence and resources of research I had done regarding my user group.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            ‘How might we?’ questions were tested against the Seven Principles of Universal Design from CEUD - questions reworded if any principles failed.
+                        </p>
+                        <img src="images/process_image_11.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Lens Card, Journey Map and User Flow
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Lastly, I made a Lens Card, Journey Map and User Flow.
+                        </p>
+                        <ul class="list-disc list-inside font-sans text-body-md text-dark-blue-400">
+                            <li>Lens Card contains my three constraints that can be followed back to a row in my evidence log.</li>
+                            <li>Journey map follows my persona , Judith, on her scenario. From start to finish.</li>
+                            <li>User flow follows the Journey map, focusing on all the features and pages Judith uses.</li>
+                        </ul>
+                        <img src="images/process_image_12.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                </div>
+            </section>
+            <section aria-labelledby="welcome" class="md:py-20">
+                <div class="flex flex-col gap-4 md:gap-6 md:text-balance">
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h2 font-bold text-accent">
+                            First Design Ideas <span class="text-text">| Weeks 6</span>
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            Weeks 6 showcases the beginning of my design process.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            For this week I had created:
+                        </p>
+                        <ul class="list-disc list-inside font-sans text-body-md text-dark-blue-400">
+                            <li>Find a moment in scenario</li>
+                            <li>Crazy 8’s</li>
+                            <li>Mark the unsuitable ideas and choose</li>
+                            <li>Redraw flow</li>
+                        </ul>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            In this week I began thinking what my user group needs and what I could design for them.
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Moment and Imagine
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            I began by choosing a moment where my person struggles to find support that suits her and her needs. Then imagined my persona in the moment I had chosen.
+                        </p>
+                        <img src="images/process_image_13.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Crazy 8’s and User flow
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            In 8 minutes, I designed 8 different interfaces. After the 8 minutes, I compared each design against my lens card constraint. My suitable designed ended up being a website.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            I chose this as it first passed all my lens card constraints and made it accessible both on mobile and on wider screened devices. It also didn’t require my user group to download an app. Kept simple to access for my user group who are looking for support.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            In addition, after choosing my interface design I had re-done my user flow, to fit my chosen design.
+                        </p>
+                        <img src="images/process_image_14.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <p class="font-display text-h3 font-bold text-accent">
+                            Prototype and Testing
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            I then began prototyping and designing my idea.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            I had prototype using sheets of paper which followed my users flow through my website
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            My original paper prototype showcased many images and complicated layout and through my testing I found that the user flow was hard to follow.
+                        </p>
+                        <p class="font-sans text-body-md text-dark-blue-400">
+                            After my testing, I redesigned my flow to be simpler and easier to follow.
+                        </p>
+                        <img src="images/process_image_15.png" alt="A group of people smiling to the camera" class="rounded-lg border border-2 border-contrast md:h-105 object-fit dark:brightness-85">
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+    <footer class="py-10 px-5 bg-divider text-text p-4 flex flex-col flex-wrap gap-8 justify-center md:p-20">
+        <div class="md:flex md:gap-30 md:mb-20">
+            <div class="flex flex-col gap-2 ">
+                <a href="index.html" class="flex flex-wrap items-center gap-2" aria-current="page">
+                    <div src="" alt="" class="rounded-sm bg-accent w-5 h-5"></div>
+                    <p class="font-display text-h2 text-left md:text-h2 font-semibold">Support Crew</p>
+                </a>
+                <p class="font-sans text-h4 text-text text-left">
+                    A community that believes technology is for all.
+                </p>
+            </div>
+            <div class="md:flex md:gap-20">
+                <div class="flex flex-col gap-4">
+                    <p class="font-sans text-h4 font-bold text-text">Explore</p>
+                    <ul class="flex flex-col justify-center gap-4 text-body-md text-left">
+                        <li><a href="request-support.html">Request support</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="coming-soon.html">Services</a></li>
+                    </ul>
+                </div>
+                <div class="hidden md:flex md:flex-col md:gap-4">
+                    <p class="font-sans text-h4 font-bold text-text">Explore</p>
+                    <ul class="flex flex-col justify-center gap-4 text-body-md text-left">
+                        <li><a href="coming-soon.html">About us</a></li>
+                        <li><a href="coming-soon.html">Contact</a></li>
+                        <li><a href="coming-soon.html">Stories</a></li>
+                    </ul>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <p class="font-sans text-h4 font-bold text-text">Reach us</p>
+                    <ul class="flex flex-col justify-center gap-4 text-body-md text-left">
+                        <li>Dublin, City Centre</li>
+                        <li>(012) 345 6789</li>
+                        <li>supportcrew@gmail.com</li>
+                    </ul>
+                </div>
             </div>
         </div>
-    </main>
-    <!-- <footer class="mt-auto bg-dark-blue-500 text-cream-500 p-4">
-        <div class="flex flex-col justify-center items-center flex-wrap gap-4">
-            <a href="" class="flex flex-wrap items-center gap-2 text-3xl">
-                <div src="" alt="" class="rounded-sm bg-background w-5 h-5"></div>
-                <h1 class="font-heading font-bold" >My App</h1>
-            </a>
-            <ul class="flex flex-col items-center justify-center gap-4 text-xl">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="process.html">Process</a></li>
-                <li><a href="how-it-works.html">How it works</a></li>
+        <hr class="-mx-5">
+        <div class="flex flex-col gap-4 md:flex-row md:justify-between">
+            <p class="font-sans text-body-md font-bold text-text">© 2026 Support Crew. All rights reserved.</p>
+            <ul class="flex gap-4 text-body-md text-left flex-wrap">
+                <li>Terms of Service</li>
+                <li>|</li>
+                <li>Private Policy</li>
+                <li>|</li>
+                <li>Cookie Policy</li>
             </ul>
         </div>
-    </footer> -->
+    </footer>
 </body>
 </html>
